@@ -8,7 +8,7 @@ A simple HTML project where team members practice Git and GitHub collaboration b
 2. Ola Hesham
 3. Radwa Adel
 4. Yasmin Ali
-5. Basma Ramadan
+5. Basmala Ramadan
 
 ## 3. What We Practiced
 - Cloning a GitHub repository.
