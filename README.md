@@ -1,17 +1,22 @@
-# Group3 Git Practice
+# Group 3 - Git & GitHub Practice
 
-## Team Members
+## 1. Project Overview
+A simple HTML project where team members practice Git and GitHub collaboration by adding their names to a shared list and working with branches.
+
+## 2. Team Members
 1. Rana Alrahmany
 2. Ola Hesham
 3. Radwa Adel
-4. Yasmine Ali
-5. Basmala Ramadan
+4. Yasmin Ali
+5. Basma Ramadan
 
----
-
-## Session 1: Basic Git & GitHub Workflow
-
-### Step 1: Clone the Repository
-Download the remote repository to your local machine:
-```bash
-git clone [https://github.com/RanaAlrahmany/Group3GitPractice.git](https://github.com/RanaAlrahmany/Group3GitPractice.git)
+## 3. What We Practiced
+- Cloning a GitHub repository.
+- Modifying HTML files.
+- Checking repository status using git status.
+- Staging changes using git add.
+- Committing changes using git commit.
+- Pushing changes to GitHub using git push.
+- Creating and switching between branches.
+- Pulling updates using git pull.
+- Merging branches using git merge.
